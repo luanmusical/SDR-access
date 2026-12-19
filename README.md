@@ -6,6 +6,8 @@ Suporta recepção via dongle RTL-SDR local (USB), ou remota via servidor **SpyS
 
 A partir da versão 1.14.0, o programa também recebe **DRM (Digital Radio Mondiale)** — o padrão de rádio digital em ondas curtas/médias usado por emissoras internacionais como a Rádio Nacional da China (CNR) e a Rádio Nova Zelândia Pacific. O receptor de DRM foi escrito do zero (sincronismo, decodificação de canal e áudio AAC/HE-AAC/xHE-AAC) e mostra o nome, idioma e tipo de programa da emissora (tecla **R**, igual o RDS do FM).
 
+A partir da versão 1.15.0, o gravador tem um quarto formato, **IQ bruto** — grava o sinal de rádio completo antes de qualquer demodulação, para estudo e análise posterior de um sinal desconhecido. Tem também um **classificador automático de sinal** (tecla **C**/**Shift+C**): aponte para uma transmissão desconhecida e o programa testa contra todos os decodificadores já embutidos (RDS, DRM, CTCSS, MDC-1200/FleetSync, APRS, ACARS e os modos de voz digital) para tentar identificar o que é, mudando de modo sozinho quando reconhece algo.
+
 ## Download
 
 Baixe a versão mais recente na aba **[Releases](../../releases)** deste repositório. O pacote já vem pronto pra rodar no Windows — não precisa instalar Python nem compilar nada. O manual completo em PDF acompanha cada Release.
